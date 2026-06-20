@@ -1,0 +1,3 @@
+# This project requires no external dependencies.
+# It uses only Python's standard library (random, unittest, io, sys).
+# Runs on Python 3.x.
